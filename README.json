@@ -24,7 +24,7 @@
                 "open_issues": 40,
                 "owner": "sebastianruder",
                 "repo": "NLP-progress",
-                "stars": 22952,
+                "stars": 22950,
                 "topics": [
                   "dialogue",
                   "machine-learning",
@@ -60,7 +60,7 @@
             "open_issues": 10,
             "owner": "yandexdataschool",
             "repo": "nlp_course",
-            "stars": 10807,
+            "stars": 10809,
             "topics": []
           },
           "first_seen": "2026-08-28T14:50:35.320Z"
@@ -81,7 +81,7 @@
             "open_issues": 2,
             "owner": "jacobeisenstein",
             "repo": "gt-nlp-class",
-            "stars": 5086,
+            "stars": 5085,
             "topics": []
           },
           "first_seen": "2026-08-28T14:50:35.320Z"
@@ -301,7 +301,7 @@
             "open_issues": 2,
             "owner": "aws-samples",
             "repo": "aws-machine-learning-university-accelerated-nlp",
-            "stars": 2436,
+            "stars": 2435,
             "topics": [
               "deep-learning",
               "gluon",
@@ -336,7 +336,7 @@
             "open_issues": 152,
             "owner": "kilimchoi",
             "repo": "engineering-blogs",
-            "stars": 39053,
+            "stars": 39058,
             "topics": [
               "engineering-blogs",
               "lists",
@@ -562,7 +562,7 @@
             "open_issues": 40,
             "owner": "sebastianruder",
             "repo": "NLP-progress",
-            "stars": 22952,
+            "stars": 22950,
             "topics": [
               "dialogue",
               "machine-learning",
@@ -587,7 +587,7 @@
             "language": "Jupyter Notebook",
             "license": null,
             "last_commit": "2026-11-27T16:02:33Z",
-            "open_issues": 260,
+            "open_issues": 262,
             "owner": "huggingface",
             "repo": "blog",
             "stars": 3582,
@@ -644,10 +644,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-28T04:08:57Z",
-            "open_issues": 244,
+            "open_issues": 245,
             "owner": "nltk",
             "repo": "nltk",
-            "stars": 14776,
+            "stars": 14775,
             "topics": [
               "machine-learning",
               "natural-language-processing",
@@ -790,7 +790,7 @@
             "open_issues": 38,
             "owner": "graykode",
             "repo": "nlp-tutorial",
-            "stars": 14932,
+            "stars": 14931,
             "topics": [
               "attention",
               "bert",
@@ -1237,7 +1237,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T11:17:52.801Z",
+    "last_updated": "2026-11-29T11:25:56.630Z",
     "original_repository_info": {
       "archived": false,
       "description": "Projects and useful articles / links",
